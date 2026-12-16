@@ -87,7 +87,7 @@ class AttritionInferenceEngine:
             "MonthlyIncome": 5000,
             "MonthlyRate": 14000,
             "NumCompaniesWorked": 2,
-            "OverTime": "No",
+            "OverTime": "0",
             "PercentSalaryHike": 13,
             "PerformanceRating": 3,
             "RelationshipSatisfaction": 3,
