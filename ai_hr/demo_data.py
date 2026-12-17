@@ -74,4 +74,6 @@ def run_demo():
     for key, value in result.items():
         print(f"{key}: {value}")
 
+    frappe.db.commit()
+    print("\nTransaction committed to database.")
     return result
